@@ -1,12 +1,5 @@
 # Invoice Text Formatter – Timing Table and Notes
 
-## Run
-
-```bash
-python Invoice_Text_Formatter.py
-```
-
-The program uses only the Python standard library.
 
 ## Timing table
 
