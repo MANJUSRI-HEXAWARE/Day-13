@@ -1,10 +1,5 @@
 # Attendance Report Generator – Short Notes
 
-## Run
-
-```bash
-python Attendance_Report_Generator.py
-```
 
 No external packages are required. Python 3.10 or later is recommended.
 
