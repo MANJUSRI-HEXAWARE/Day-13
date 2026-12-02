@@ -1,13 +1,5 @@
 # Customer Master De-duplication – Demonstration and Notes
 
-## Run
-
-```bash
-python Customer_Master_Deduplication.py
-```
-
-Python 3.10 or later is recommended. No external packages are needed.
-
 ## Demonstration
 
 The program creates four customer records. Two records use the same email with different letter casing, so the `set` treats them as one customer.
